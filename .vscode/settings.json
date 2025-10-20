@@ -1,0 +1,21 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.project.sourcePaths": [
+    "core/src/main/java",
+    "SPD-classes/src/main/java",
+    "services/src/main/java"
+  ],
+  "java.project.referencedLibraries": ["lib/**/*.jar"],
+  "java.project.outputPath": "build/classes",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-11",
+      "path": "/usr/lib/jvm/java-21-openjdk-amd64"
+    }
+  ],
+  "java.import.gradle.enabled": true,
+  "java.import.gradle.wrapper.enabled": true,
+  "java.import.gradle.java.home": "/usr/lib/jvm/java-21-openjdk-amd64",
+  "editor.formatOnSave": false
+}
